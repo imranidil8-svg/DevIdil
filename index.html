@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>DevIdil</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>DevIdil</h1>
+
+<nav>
+
+<a href="#about">About</a>
+<a href="#tools">Tools</a>
+<a href="#requests">Requests</a>
+
+</nav>
+
+<div class="controls">
+
+<button id="darkBtn">🌙</button>
+<button id="lightBtn">☀</button>
+<button id="lockColor">🎨</button>
+
+</div>
+
+</header>
+
+
+<section class="card hero">
+
+<img src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png">
+
+<h2>Hello I'm DevIdil</h2>
+
+<p>Young developer learning programming.</p>
+
+</section>
+
+
+<section class="card" id="about">
+
+<h2>About Me</h2>
+
+<p>I love programming and game development.</p>
+
+</section>
+
+
+<section class="card" id="tools">
+
+<h2>Tools</h2>
+
+<div class="grid">
+
+<div class="tool">HTML</div>
+<div class="tool">CSS</div>
+<div class="tool">JavaScript</div>
+<div class="tool">Godot</div>
+
+</div>
+
+</section>
+
+
+
+<section class="card" id="requests">
+
+<h2>Project Requests</h2>
+
+<input id="reqName" placeholder="Your name">
+
+<textarea id="reqText" placeholder="Your request"></textarea>
+
+<button onclick="addRequest()">Send</button>
+
+<div id="requestList"></div>
+
+</section>
+
+
+
+<section class="card">
+
+<h2>Rate this Website</h2>
+
+<div class="stars">
+
+<span class="star">★</span>
+<span class="star">★</span>
+<span class="star">★</span>
+<span class="star">★</span>
+<span class="star">★</span>
+
+</div>
+
+<div class="likes">
+
+<button onclick="like()">👍 <span id="likeCount">0</span></button>
+
+<button onclick="dislike()">👎 <span id="dislikeCount">0</span></button>
+
+</div>
+
+</section>
+
+
+
+<section class="card">
+
+<h2>Visitors</h2>
+
+<img src="https://api.visitorbadge.io/api/visitors?path=devidil&countColor=%236c63ff">
+
+</section>
+
+
+<footer>
+
+<p>DevIdil © 2026</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
